@@ -1,0 +1,14 @@
+target/
+*.class
+*.log
+*.pdf
+/Administradores.txt
+/Usuarios.txt
+/Inspectores.txt
+/Configuracion.txt
+.env
+.idea/
+.vscode/
+nbproject/private/
+.DS_Store
+Thumbs.db
